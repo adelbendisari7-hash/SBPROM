@@ -77,8 +77,10 @@ Tâches :
 
 ## 3. Mise en ligne et technique
 
-- [ ] **Déployer** sur Vercel ou un autre hébergeur. Il faut l'accord de l'utilisateur et son compte ; ne rien publier sans son feu vert. Skill : `deploy-to-vercel`.
-- [ ] Brancher le nom de domaine, puis soumettre le sitemap à Google Search Console.
+- [x] **Déploiement sur Vercel** (16/12/2026) : chaque envoi sur la branche `main` de GitHub redéploie le site automatiquement.
+- [ ] **Variables secrètes à saisir par l'utilisateur sur Vercel** (Project Settings → Environment Variables, pour Production et Preview) : `SUPABASE_SERVICE_ROLE_KEY`, `ADMIN_USER`, `ADMIN_PASSWORD` (mot de passe solide). Redéployer ensuite. Déjà renseignées : `SUPABASE_URL`, `SITE_NOINDEX=1`, `NEXT_PUBLIC_SITE_URL`.
+- [ ] Jour du lancement officiel : retirer `SITE_NOINDEX`, brancher le nom de domaine, mettre à jour `NEXT_PUBLIC_SITE_URL`, puis soumettre le sitemap à Google Search Console.
+- [ ] Le dépôt GitHub est **public** : envisager de le passer en privé (Vercel fonctionne aussi avec un dépôt privé).
 - [x] Enregistrement des demandes et alerte à l'équipe : code fait le 16/12/2026 (voir « Activation » ci-dessous).
 - [x] Mesure d'audience avec bandeau de consentement : code fait le 16/12/2026 (voir « Activation »).
 - [ ] Fiche Google Business Profile : à créer **par SB Prom**, en suivant `docs/fiche-google-business-profile.md`.
@@ -106,7 +108,7 @@ Issues d'une recherche sur les meilleurs sites de promoteurs. Les reprendre au d
 - [x] A10. Version anglaise pour la diaspora hors pays francophones. **Fait le 16/12/2026.**
 
 **B. Faisables maintenant, mais avec un compte ou votre accord** (déploiement, base de données, outils de mesure)
-- [ ] B1. Mise en ligne en préproduction sur Vercel.
+- [x] B1. Mise en ligne sur Vercel. **Fait le 16/12/2026** : https://sbprom-liard.vercel.app (projet Vercel « sbprom », dépôt GitHub adelbendisari7-hash/SBPROM, branche `main`, dossier racine `site`). Indexation Google désactivée (`SITE_NOINDEX=1`) en attendant la validation du client.
 - [x] B2. Mini back-office protégé : l'équipe SB Prom met à jour les disponibilités (libre, réservé, vendu) et les photos du chantier sans développeur (Supabase). **Fait le 16/12/2026 : code prêt, page `/admin`, à activer.**
 - [x] B3. Demandes de contact enregistrées et transmises en quelques minutes (e-mail ou Telegram), avec la page d'origine de chaque demande. Répondre vite est ce qui décide la visite. **Fait le 16/12/2026 : code prêt, `/api/leads`, à activer.**
 - [x] B4. Mesure d'audience (GA4, Meta Pixel), avec bandeau de consentement, pour mesurer les clics WhatsApp et les appels. **Fait le 16/12/2026 : code prêt, à activer.**

@@ -37,4 +37,5 @@
 - Ne jamais créer de projet Supabase, de compte ni de clé sans l'accord de l'utilisateur. Seul le projet Supabase « SBPROM » concerne ce site : ne pas toucher aux autres projets de l'organisation.
 - Vérifier avant de livrer : `npx tsc --noEmit`, `npm run lint`, `npm run build`.
 - Serveur local : `npm run dev -- --port 3210`.
+- Déploiement : projet Vercel « sbprom » (équipe adelbendisari7-hashs-projects, dossier racine `site`), relié au dépôt GitHub public adelbendisari7-hash/SBPROM. Chaque envoi sur `main` redéploie https://sbprom-liard.vercel.app. Ne pousser qu'avec l'accord de l'utilisateur. Le dépôt étant public, n'y mettre aucun secret ni aucune information interne sensible.
 - Ne rien publier ni déployer sans l'accord explicite de l'utilisateur.
